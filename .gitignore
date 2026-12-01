@@ -1,0 +1,6 @@
+/build*/
+/out/
+*.dll
+*.lib
+*.pdb
+.vs/
